@@ -1,0 +1,38 @@
+/* Accessibility: Keyboard Navigation and Focus Visibility */
+
+/* Visible Focus for Keyboard Users */
+:focus-visible {
+  outline: 3px solid var(--accent-color);
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+
+/* Navigation Links */
+.nav-links a:focus-visible {
+  color: var(--accent-color);
+  outline: 2px solid var(--accent-color);
+  outline-offset: 5px;
+}
+
+/* Buttons */
+button:focus-visible,
+.nav-contact:focus-visible,
+.not-found-button:focus-visible {
+  outline: 3px solid var(--accent-color);
+  outline-offset: 4px;
+}
+
+/* Form Fields */
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--accent-color);
+  outline-offset: 2px;
+}
+
+/* Respect Reduced Motion Preference */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+}

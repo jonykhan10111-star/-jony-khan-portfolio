@@ -1,0 +1,331 @@
+/* Projects Section: Project Cards, Images, Technology Tags and Responsive Layout */
+
+/* Main Section */
+.projects-section {
+  padding: 110px 7%;
+  background: #0b1020;
+  color: #f8fafc;
+}
+
+.projects-container {
+  max-width: 1250px;
+  margin: 0 auto;
+}
+
+/* Section Heading */
+.projects-heading {
+  text-align: center;
+  margin-bottom: 65px;
+}
+
+.projects-label {
+  display: inline-block;
+  color: #60a5fa;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 15px;
+}
+
+.projects-heading h2 {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: clamp(35px, 5vw, 52px);
+  margin-bottom: 15px;
+}
+
+.projects-heading h2 span {
+  background: linear-gradient(90deg, #3b82f6, #a78bfa);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.projects-heading p {
+  color: #94a3b8;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* Projects Grid */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+}
+
+/* Project Card */
+.project-card {
+  overflow: hidden;
+  border: 1px solid rgba(148, 163, 184, 0.15);
+  border-radius: 18px;
+  background: #111a2e;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-7px);
+  border-color: rgba(96, 165, 250, 0.6);
+}
+
+.project-featured {
+  grid-column: span 2;
+}
+
+/* Project Image */
+.project-image-wrapper {
+  position: relative;
+  height: 260px;
+  overflow: hidden;
+  background: #172554;
+}
+
+.project-featured .project-image-wrapper {
+  height: 340px;
+}
+
+.project-image {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.project-card:hover .project-image {
+  transform: scale(1.05);
+}
+
+/* Image Overlay */
+.project-image-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(11, 16, 32, 0.65);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.project-card:hover .project-image-overlay {
+  opacity: 1;
+}
+
+.project-image-overlay a {
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #2563eb;
+  color: white;
+}
+
+/* Project Content */
+.project-content {
+  padding: 27px;
+}
+
+.project-category {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #60a5fa;
+  font-size: 11px;
+  margin-bottom: 13px;
+}
+
+.project-content h3 {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 23px;
+  margin-bottom: 12px;
+}
+
+.project-description {
+  color: #94a3b8;
+  font-size: 13px;
+  line-height: 1.9;
+  margin-bottom: 20px;
+}
+
+/* Technology Tags */
+.project-technologies {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.project-technologies span {
+  padding: 8px 11px;
+  border-radius: 7px;
+  background: rgba(59, 130, 246, 0.1);
+  color: #0475fe;
+  font-size: 10px;
+}
+
+/* Project Links */
+.project-links {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 25px;
+  padding-top: 20px;
+  border-top: 1px solid #334155;
+}
+
+.project-live-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #60a5fa;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.project-github-link {
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #334155;
+  border-radius: 50%;
+  color: #cbd5e1;
+  transition: 0.3s ease;
+}
+
+.project-github-link:hover {
+  color: white;
+  background: #2563eb;
+  border-color: #2563eb;
+}
+
+/* Bottom Link */
+.projects-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  margin-top: 50px;
+}
+
+.projects-bottom p {
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.projects-bottom a {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #60a5fa;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* Accessibility: Projects Section Color Contrast Optimization */
+
+/* Section Label */
+.projects-label {
+  color: var(--accent-color);
+}
+
+/* Heading Gradient - Light Mode */
+:root[data-theme="light"] .projects-heading h2 span {
+  background: linear-gradient(90deg, #1d4ed8, #6d28d9);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+/* Section Description */
+.projects-heading p,
+.project-description,
+.projects-bottom p {
+  color: var(--text-muted);
+}
+
+/* Project Card Heading */
+.project-content h3 {
+  color: var(--text-primary);
+}
+
+/* Project Category and Links */
+.project-category,
+.project-live-link,
+.projects-bottom a {
+  color: var(--accent-color);
+}
+
+/* Technology Tags - Dark Mode */
+.project-technologies span {
+  color: #bfdbfe;
+  background: rgba(59, 130, 246, 0.12);
+}
+
+/* GitHub Link */
+.project-github-link {
+  color: var(--text-secondary);
+}
+
+/* Light Mode Technology Tags */
+:root[data-theme="light"] .project-technologies span {
+  color: #1e40af;
+  background: #dbeafe;
+}
+
+/* Light Mode GitHub Link */
+:root[data-theme="light"] .project-github-link {
+  color: #334155;
+  border-color: #cbd5e1;
+}
+
+/* Project Image Overlay Link */
+.project-image-overlay a {
+  color: #ffffff;
+}
+
+/* Tablet Responsive */
+@media (max-width: 800px) {
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-featured {
+    grid-column: span 1;
+  }
+
+  .project-featured .project-image-wrapper {
+    height: 260px;
+  }
+}
+
+/* Mobile Responsive */
+@media (max-width: 550px) {
+  .projects-section {
+    padding: 80px 5%;
+  }
+
+  .projects-heading {
+    margin-bottom: 40px;
+  }
+
+  .project-image-wrapper,
+  .project-featured .project-image-wrapper {
+    height: 210px;
+  }
+
+  .project-content {
+    padding: 20px;
+  }
+
+  .project-content h3 {
+    font-size: 20px;
+  }
+
+  .projects-bottom {
+    flex-direction: column;
+    text-align: center;
+  }
+}

@@ -1,0 +1,252 @@
+/* Animations: Scroll Reveal, Floating Motion, Hover and Interactive Effects */
+
+/* Global Smooth Scrolling */
+section {
+  scroll-margin-top: 90px;
+}
+
+/* Reusable Scroll Reveal Animation */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.reveal {
+  animation: fadeUp 0.8s ease both;
+}
+
+.reveal-delay-1 {
+  animation-delay: 0.2s;
+}
+
+.reveal-delay-2 {
+  animation-delay: 0.4s;
+}
+
+.reveal-delay-3 {
+  animation-delay: 0.6s;
+}
+
+/* Scroll Reveal Animation */
+.scroll-reveal {
+  opacity: 0;
+  transform: translateY(25px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.scroll-reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Advanced Hover Effects */
+
+/* About Section */
+.about-highlight,
+.journey-item {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.about-highlight:hover,
+.journey-item:hover {
+  transform: translateY(-5px);
+}
+
+/* Skills Section */
+.skill-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.skill-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 15px 35px rgba(59, 130, 246, 0.12);
+}
+
+/* Experience Section */
+.experience-card,
+.education-card,
+.learning-card,
+.achievement-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.experience-card:hover,
+.education-card:hover,
+.learning-card:hover,
+.achievement-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 35px rgba(59, 130, 246, 0.12);
+}
+
+/* Project Cards */
+.project-card {
+  cursor: pointer;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+  border-color: #3b82f6;
+  box-shadow: 0 18px 40px rgba(59, 130, 246, 0.15);
+}
+
+.project-card-arrow {
+  transition: transform 0.3s ease;
+}
+
+.project-card:hover .project-card-arrow {
+  transform: translate(4px, -4px);
+}
+
+/* Service Cards */
+.service-card {
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 18px 40px rgba(59, 130, 246, 0.15);
+}
+
+/* Service Icon Effects */
+.service-icon {
+  transition: transform 0.35s ease;
+}
+
+.service-card:hover .service-icon {
+  transform: rotate(8deg) scale(1.08);
+}
+
+/* Button Effects */
+button,
+.hero-btn,
+.nav-contact {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+button:hover,
+.hero-btn:hover,
+.nav-contact:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(59, 130, 246, 0.2);
+}
+
+/* Interactive Button Click Effects */
+button:active,
+.hero-btn:active,
+.nav-contact:active {
+  transform: scale(0.96);
+  transition: transform 0.1s ease;
+}
+
+/* Hero Section Floating Animation */
+@keyframes floatingMotion {
+  0% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+
+  100% {
+    transform: translateY(0);
+  }
+}
+
+.floating-element {
+  animation: floatingMotion 4s ease-in-out infinite;
+}
+
+.floating-element-slow {
+  animation: floatingMotion 6s ease-in-out infinite;
+}
+
+.floating-element-fast {
+  animation: floatingMotion 3s ease-in-out infinite;
+}
+
+/* Animation Performance Optimization */
+.scroll-reveal {
+  will-change: auto;
+}
+
+/* Accessibility: Respect Reduced Motion Preferences */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .reveal {
+    animation: none;
+  }
+
+  .scroll-reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .floating-element,
+  .floating-element-slow,
+  .floating-element-fast {
+    animation: none;
+  }
+
+  .project-card,
+  .skill-card,
+  .experience-card,
+  .service-card,
+  .about-highlight,
+  .journey-item,
+  .education-card,
+  .learning-card,
+  .achievement-card,
+  button,
+  .hero-btn,
+  .nav-contact {
+    transition: none;
+  }
+
+  .project-card:hover,
+  .skill-card:hover,
+  .experience-card:hover,
+  .service-card:hover,
+  .about-highlight:hover,
+  .journey-item:hover,
+  .education-card:hover,
+  .learning-card:hover,
+  .achievement-card:hover,
+  button:hover,
+  .hero-btn:hover,
+  .nav-contact:hover {
+    transform: none;
+  }
+
+  button:active,
+  .hero-btn:active,
+  .nav-contact:active {
+    transform: none;
+  }
+
+  .project-card:hover .project-card-arrow,
+  .service-card:hover .service-icon {
+    transform: none;
+  }
+
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

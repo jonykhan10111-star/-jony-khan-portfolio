@@ -1,0 +1,6 @@
+# Robots.txt - Jony Khan Portfolio
+
+User-agent: *
+Allow: /
+
+Sitemap: https://your-domain.com/sitemap.xml

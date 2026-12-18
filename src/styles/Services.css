@@ -1,0 +1,212 @@
+/* Services Section: Service Cards, Icons, Tags and Responsive Layout */
+
+/* Main Section */
+.services-section {
+  padding: 110px 7%;
+  background: #0b1020;
+  color: #f8fafc;
+}
+
+.services-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Section Heading */
+.services-heading {
+  max-width: 650px;
+  margin-bottom: 55px;
+}
+
+.services-label {
+  color: #60a5fa;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.services-heading h2 {
+  font-size: clamp(32px, 5vw, 48px);
+  margin: 15px 0;
+}
+
+.services-heading h2 span {
+  color: #3b82f6;
+}
+
+.services-heading p {
+  color: #94a3b8;
+  line-height: 1.8;
+}
+
+/* Services Grid */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+/* Service Card */
+.service-card {
+  position: relative;
+  padding: 32px;
+  background: #111a2e;
+  border: 1px solid #26334c;
+  border-radius: 18px;
+  transition: 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-7px);
+  border-color: #3b82f6;
+  background: #06193c;
+}
+
+/* Card Top */
+.service-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+}
+
+.service-card-top > span {
+  color: #64748b;
+  font-size: 14px;
+}
+
+/* Service Icon */
+.service-icon {
+  width: 52px;
+  height: 52px;
+  display: grid;
+  place-items: center;
+  color: #60a5fa;
+  background: #1e3a5f;
+  border-radius: 14px;
+}
+
+/* Card Content */
+.service-card h3 {
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+.service-card p {
+  color: #94a3b8;
+  line-height: 1.8;
+  min-height: 58px;
+}
+
+/* Service Tags */
+.service-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-top: 22px;
+}
+
+.service-tags span {
+  padding: 7px 11px;
+  font-size: 12px;
+  color: #bfdbfe;
+  background: #1e293b;
+  border-radius: 20px;
+}
+
+/* Card Arrow */
+.service-card-arrow {
+  position: absolute;
+  right: 30px;
+  bottom: 30px;
+  color: #60a5fa;
+}
+
+/* Accessibility: Services Section Color Contrast Optimization */
+
+/* Section Label */
+.services-label {
+  color: var(--accent-color);
+}
+
+/* Section Heading */
+.services-heading h2 {
+  color: var(--text-primary);
+}
+
+/* Heading Gradient - Light Mode */
+:root[data-theme="light"] .services-heading h2 span {
+  color: #1d4ed8;
+}
+
+/* Section Description */
+.services-heading p,
+.service-card p {
+  color: var(--text-muted);
+}
+
+/* Service Card Heading */
+.service-card h3 {
+  color: var(--text-primary);
+}
+
+/* Card Number */
+.service-card-top > span {
+  color: var(--text-muted);
+}
+
+/* Service Icon */
+.service-icon {
+  color: var(--accent-color);
+}
+
+/* Service Tags - Dark Mode */
+.service-tags span {
+  color: #bfdbfe;
+  background: #1e293b;
+}
+
+/* Card Arrow */
+.service-card-arrow {
+  color: var(--accent-color);
+}
+
+/* Light Mode Service Tags */
+:root[data-theme="light"] .service-tags span {
+  color: #1e40af;
+  background: #dbeafe;
+}
+
+/* Light Mode Service Card Hover */
+:root[data-theme="light"] .service-card:hover {
+  background: #eff6ff;
+  border-color: #2563eb;
+}
+
+/* Light Mode Service Icon */
+:root[data-theme="light"] .service-icon {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+/* Tablet Responsive */
+@media (max-width: 768px) {
+  .services-section {
+    padding: 80px 6%;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+  .service-card {
+    padding: 24px;
+  }
+
+  .service-card h3 {
+    font-size: 19px;
+  }
+}

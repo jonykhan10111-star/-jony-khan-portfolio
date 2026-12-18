@@ -1,0 +1,21 @@
+@import "./styles/Global.css";
+@import "./styles/Navbar.css";
+@import "./styles/Hero.css";
+@import "./styles/About.css";
+@import "./styles/Skills.css";
+@import "./styles/Experience.css";
+@import "./styles/Projects.css";
+@import "./styles/Services.css";
+@import "./styles/Animations.css";
+@import "./styles/Blog.css";
+@import "./styles/BlogDetails.css";
+@import "./styles/Testimonials.css";
+@import "./styles/Contact.css";
+@import "./styles/Footer.css";
+@import "./styles/LoadingScreen.css";
+@import "./styles/CustomCursor.css";
+@import "./styles/MicroInteractions.css";
+@import "./styles/NotFound.css";
+@import "./styles/Accessibility.css";
+
+@import "./styles/Theme.css";

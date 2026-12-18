@@ -1,0 +1,132 @@
+/* Testimonials and Professional Credibility Section */
+
+.testimonials-section {
+  padding: 100px 8%;
+}
+
+.testimonials-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.testimonials-heading {
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.testimonials-heading > p {
+  color: #6366f1;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+/* Gradient Heading Text Styling */
+
+.gradient-text {
+  background: linear-gradient(90deg, #6366f1, #a855f7);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+.testimonials-heading span {
+  opacity: 0.7;
+}
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.testimonial-card {
+  padding: 30px;
+  border: 1px solid rgba(128, 128, 128, 0.2);
+  border-radius: 16px;
+  background: rgba(128, 128, 128, 0.05);
+  transition: 0.3s ease;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-7px);
+  border-color: #6366f1;
+}
+
+.testimonial-icon {
+  font-size: 30px;
+  color: #6366f1;
+  margin-bottom: 15px;
+}
+
+.testimonial-card h3 {
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+.testimonial-card p {
+  line-height: 1.8;
+  opacity: 0.75;
+}
+
+@media (max-width: 768px) {
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .testimonials-heading h2 {
+    font-size: 30px;
+  }
+}
+
+/* Accessibility: Testimonials Section Color Contrast Optimization */
+
+/* Section Label */
+.testimonials-heading > p {
+  color: var(--accent-color);
+}
+
+/* Gradient Heading */
+:root[data-theme="light"] .testimonials-section .gradient-text {
+  background: linear-gradient(90deg, #1d4ed8, #6d28d9);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+/* Heading Text */
+.testimonials-heading h2 {
+  color: var(--text-primary);
+}
+
+/* Card Styling */
+.testimonial-card {
+  background: var(--bg-card);
+  border-color: var(--border-color);
+}
+
+.testimonial-card h3 {
+  color: var(--text-primary);
+}
+
+.testimonial-card p {
+  color: var(--text-secondary);
+  opacity: 1;
+}
+
+/* Testimonial Icon */
+.testimonial-icon {
+  color: var(--accent-color);
+}
+
+/* Card Hover */
+.testimonial-card:hover {
+  border-color: var(--accent-color);
+}
+
+/* Keyboard Focus */
+.testimonial-card:focus-within {
+  outline: 2px solid var(--accent-color);
+  outline-offset: 4px;
+}

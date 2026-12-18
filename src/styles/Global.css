@@ -1,0 +1,43 @@
+/* Global Styles: Fonts, Reset and Base Layout */
+/* Global Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* HTML */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Body */
+body {
+  font-family: "Inter", sans-serif;
+  background: #0b1020;
+  color: #f8fafc;
+  overflow-x: hidden;
+}
+
+/* Form Elements */
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+/* Links */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Root Container */
+#root {
+  min-height: 100vh;
+}
+
+/* Global Section */
+section {
+  scroll-margin-top: 85px;
+}

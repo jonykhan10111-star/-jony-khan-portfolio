@@ -1,0 +1,610 @@
+/* Dark Mode and Light Mode Theme Styles */
+
+/* ==========================================
+   1. DARK THEME (DEFAULT)
+========================================== */
+
+:root {
+  color-scheme: dark;
+
+  --bg-primary: #0b1020;
+  --bg-secondary: #0f172a;
+  --bg-card: #111a2e;
+  --bg-card-hover: #15213a;
+
+  --text-primary: #f8fafc;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+  --text-soft: #94a3b8;
+
+  --border-color: rgba(148, 163, 184, 0.15);
+  --border-strong: #334155;
+
+  --navbar-bg: rgba(11, 16, 32, 0.95);
+
+  --accent-color: #60a5fa;
+  --accent-soft: rgba(59, 130, 246, 0.08);
+  --accent-border: rgba(96, 165, 250, 0.2);
+
+  --shadow-card: 0 20px 50px rgba(0, 0, 0, 0.2);
+}
+
+
+/* ==========================================
+   2. LIGHT THEME
+========================================== */
+
+:root[data-theme="light"] {
+  color-scheme: light;
+
+  --bg-primary: #f8fafc;
+  --bg-secondary: #f1f5f9;
+  --bg-card: #ffffff;
+  --bg-card-hover: #f8fafc;
+
+  --text-primary: #0f172a;
+  --text-secondary: #334155;
+  --text-muted: #475569;
+  --text-soft: #475569;
+
+  --border-color: rgba(15, 23, 42, 0.12);
+  --border-strong: #cbd5e1;
+
+  --navbar-bg: rgba(248, 250, 252, 0.95);
+
+  --accent-color: #2563eb;
+  --accent-soft: rgba(37, 99, 235, 0.07);
+  --accent-border: rgba(37, 99, 235, 0.2);
+
+  --shadow-card: 0 20px 50px rgba(15, 23, 42, 0.08);
+}
+
+
+/* ==========================================
+   3. GLOBAL THEME
+========================================== */
+
+html,
+body {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+body {
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+}
+
+
+/* ==========================================
+   4. NAVBAR THEME
+========================================== */
+
+.navbar {
+  background: var(--navbar-bg);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.logo {
+  color: var(--text-primary);
+}
+
+.logo-dot {
+  color: var(--accent-color);
+}
+
+.nav-links a {
+  color: var(--text-muted);
+}
+
+.nav-links a:hover {
+  color: var(--accent-color);
+}
+
+.menu-toggle {
+  color: var(--text-primary);
+}
+
+.nav-contact {
+  color: #ffffff;
+}
+
+.theme-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  background: var(--bg-card);
+  color: var(--accent-color);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.theme-toggle:hover {
+  background: var(--accent-soft);
+  border-color: var(--accent-color);
+  transform: translateY(-2px);
+}
+
+
+/* ==========================================
+   5. MOBILE NAVBAR THEME
+========================================== */
+
+@media (max-width: 700px) {
+  .nav-links {
+    background: var(--bg-secondary);
+    border-bottom: 1px solid var(--border-color);
+  }
+
+  .nav-links a {
+    color: var(--text-primary);
+  }
+}
+
+
+/* ==========================================
+   6. HERO SECTION THEME
+========================================== */
+
+.hero-section {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+.hero-badge {
+  background: var(--bg-card);
+  border-color: var(--border-color);
+  color: var(--text-secondary);
+}
+
+.hero-subtitle {
+  color: var(--text-secondary);
+}
+
+.hero-description {
+  color: var(--text-muted);
+}
+
+.hero-btn-secondary {
+  border-color: var(--border-strong);
+  color: var(--text-primary);
+}
+
+.hero-btn-secondary:hover {
+  border-color: var(--accent-color);
+  color: var(--accent-color);
+}
+
+.hero-social-link {
+  border-color: var(--border-strong);
+  color: var(--text-secondary);
+}
+
+.social-divider {
+  background: var(--border-strong);
+}
+
+.social-text {
+  color: var(--text-soft);
+}
+
+.hero-profile-card {
+  background: var(--bg-card);
+  border-color: var(--border-color);
+  box-shadow: var(--shadow-card);
+}
+
+.profile-card-header,
+.profile-role,
+.profile-card-footer {
+  color: var(--text-muted);
+}
+
+.profile-divider {
+  background: var(--border-strong);
+}
+
+.profile-skills-title {
+  color: var(--text-soft);
+}
+
+.profile-skills span {
+  background: var(--accent-soft);
+  border-color: var(--accent-border);
+  color: var(--text-secondary);
+}
+
+.floating-badge {
+  background: var(--bg-card);
+  border-color: var(--border-color);
+  box-shadow: var(--shadow-card);
+}
+
+
+/* ==========================================
+   7. ABOUT SECTION THEME
+========================================== */
+
+.about-section {
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+}
+
+.about-heading h2,
+.about-text h3 {
+  color: var(--text-primary);
+}
+
+.about-heading p,
+.about-text > p {
+  color: var(--text-muted);
+}
+
+.about-highlight {
+  background: var(--bg-card);
+  border-color: var(--border-color);
+}
+
+.about-highlight h4 {
+  color: var(--text-primary);
+}
+
+.about-highlight span {
+  color: var(--text-muted);
+}
+
+.about-journey {
+  background: var(--bg-card);
+  border-color: var(--border-color);
+  box-shadow: var(--shadow-card);
+}
+
+.journey-heading h3,
+.journey-details h4 {
+  color: var(--text-primary);
+}
+
+.journey-item:not(:last-child)::before {
+  background: var(--border-strong);
+}
+
+.journey-details p {
+  color: var(--text-muted);
+}
+
+.about-bottom {
+  background: var(--accent-soft);
+  border-color: var(--accent-border);
+}
+
+.about-bottom p {
+  color: var(--text-secondary);
+}
+
+
+/* ==========================================
+   8. SKILLS SECTION THEME
+========================================== */
+
+.skills-section {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+.skills-heading h2 {
+  color: var(--text-primary);
+}
+
+.skills-heading p {
+  color: var(--text-muted);
+}
+
+.skill-card {
+  background: var(--bg-card);
+  border-color: var(--border-color);
+}
+
+.skill-card h3 {
+  color: var(--text-primary);
+}
+
+.skill-description {
+  color: var(--text-muted);
+}
+
+.skill-count {
+  background: var(--accent-soft);
+  color: var(--text-secondary);
+}
+
+.skill-tag {
+  background: var(--accent-soft);
+  border-color: var(--accent-border);
+  color: var(--text-secondary);
+}
+
+.skills-bottom {
+  background: var(--accent-soft);
+  border-color: var(--accent-border);
+}
+
+.skills-bottom h3 {
+  color: var(--text-primary);
+}
+
+
+/* ==========================================
+   9. EXPERIENCE SECTION THEME
+========================================== */
+
+.experience-section {
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+}
+
+.experience-card,
+.education-card,
+.achievement-card {
+  background: var(--bg-card);
+  border-color: var(--border-color);
+  box-shadow: var(--shadow-card);
+}
+
+.experience-column-heading h3{
+  color: var(--text-primary);
+}
+/* Accessibility: Experience Card Heading Contrast */
+
+.experience-card h3,
+.education-card h3,
+.achievement-card h3 {
+  color: var(--text-primary);
+}
+
+
+.experience-card p,
+.education-card p,
+.achievement-card p {
+  color: var(--text-muted);
+}
+
+.education-topics span {
+  background: var(--accent-soft);
+  border-color: var(--accent-border);
+  color: var(--text-secondary);
+}
+
+
+/* ==========================================
+   10. PROJECTS SECTION THEME
+========================================== */
+
+.projects-section {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+.project-card {
+  background: var(--bg-card);
+  border-color: var(--border-color);
+  box-shadow: var(--shadow-card);
+}
+
+.project-card h3 {
+  color: var(--text-primary);
+}
+
+.project-card p {
+  color: var(--text-muted);
+}
+
+.project-image-wrapper {
+  background: var(--bg-secondary);
+}
+
+.project-github-link {
+  color: var(--text-secondary);
+}
+
+.project-links {
+  border-color: var(--border-color);
+}
+
+
+/* ==========================================
+   11. SERVICES SECTION THEME
+========================================== */
+
+.services-section {
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+}
+
+.service-card {
+  background: var(--bg-card);
+  border-color: var(--border-color);
+  box-shadow: var(--shadow-card);
+}
+
+.service-card h3 {
+  color: var(--text-primary);
+}
+
+.service-card p {
+  color: var(--text-muted);
+}
+
+.service-icon {
+  background: var(--accent-soft);
+  color: var(--accent-color);
+}
+
+.service-tags span {
+  background: var(--accent-soft);
+  border-color: var(--accent-border);
+  color: var(--text-secondary);
+}
+
+/* Light Mode: Services Card Hover Background */
+
+:root[data-theme="light"] .service-card:hover {
+  background: #ffffff;
+  border-color: var(--accent-color);
+}
+/* ==========================================
+   12. BLOG SECTION THEME
+========================================== */
+
+.blog-section,
+.blog-details-section {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+.blog-card,
+.blog-details-card {
+  background: var(--bg-card);
+  border-color: var(--border-color);
+  box-shadow: var(--shadow-card);
+}
+
+.blog-card h3,
+.blog-details-card h2,
+.blog-details-card h3 {
+  color: var(--text-primary);
+}
+
+.blog-card p,
+.blog-details-card p {
+  color: var(--text-muted);
+}
+
+
+/* ==========================================
+   13. TESTIMONIALS SECTION THEME
+========================================== */
+
+.testimonials-section {
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+}
+
+.testimonial-card {
+  background: var(--bg-card);
+  border-color: var(--border-color);
+  box-shadow: var(--shadow-card);
+}
+
+.testimonial-card h3 {
+  color: var(--text-primary);
+}
+
+.testimonial-card p {
+  color: var(--text-muted);
+}
+
+
+/* ==========================================
+   14. CONTACT SECTION THEME
+========================================== */
+
+.contact-section {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+.contact-card,
+.contact-info-card {
+  background: var(--bg-card);
+  border-color: var(--border-color);
+}
+
+.contact-card h3,
+.contact-info-card h3 {
+  color: var(--text-primary);
+}
+
+.contact-card p,
+.contact-info-card p {
+  color: var(--text-muted);
+}
+
+.contact-section input,
+.contact-section textarea {
+  background: var(--bg-secondary);
+  border-color: var(--border-color);
+  color: var(--text-primary);
+}
+
+.contact-section input::placeholder,
+.contact-section textarea::placeholder {
+  color: var(--text-soft);
+}
+
+
+/* ==========================================
+   15. FOOTER THEME
+========================================== */
+
+.footer {
+  background: var(--bg-secondary);
+  border-top: 1px solid var(--border-color);
+  color: var(--text-primary);
+}
+
+.footer p,
+.footer-description {
+  color: var(--text-muted);
+}
+
+.footer a {
+  color: var(--text-secondary);
+}
+
+.footer a:hover {
+  color: var(--accent-color);
+}
+
+
+/* ==========================================
+   16. SHARED THEME TRANSITIONS
+========================================== */
+
+.navbar,
+.hero-section,
+.about-section,
+.skills-section,
+.experience-section,
+.projects-section,
+.services-section,
+.blog-section,
+.blog-details-section,
+.testimonials-section,
+.contact-section,
+.footer,
+.hero-profile-card,
+.floating-badge,
+.about-highlight,
+.about-journey,
+.skill-card,
+.experience-card,
+.education-card,
+.achievement-card,
+.project-card,
+.service-card,
+.blog-card,
+.blog-details-card,
+.testimonial-card,
+.contact-card,
+.contact-info-card {
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}

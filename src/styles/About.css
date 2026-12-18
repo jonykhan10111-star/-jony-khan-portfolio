@@ -1,0 +1,300 @@
+/* About Section Styles: Layout, Highlights, Developer Journey and Responsive Design */
+
+/* Main About Section */
+.about-section {
+  padding: 110px 7%;
+  background: #0f172a;
+  color: #f8fafc;
+}
+
+.about-container {
+  max-width: 1250px;
+  margin: 0 auto;
+}
+
+/* Section Heading */
+.about-heading {
+  text-align: center;
+  margin-bottom: 65px;
+}
+
+.about-label {
+  display: inline-block;
+  color: #60a5fa;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 15px;
+}
+
+.about-heading h2 {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: clamp(35px, 5vw, 52px);
+  font-weight: 800;
+  margin-bottom: 15px;
+}
+
+.about-heading h2 span {
+  background: linear-gradient(90deg, #3b82f6, #a78bfa);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.about-heading p {
+  color: #94a3b8;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* About Main Layout */
+.about-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 65px;
+  align-items: start;
+}
+
+/* About Text */
+.about-text h3 {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 27px;
+  line-height: 1.5;
+  margin-bottom: 22px;
+}
+
+.about-text > p {
+  color: #94a3b8;
+  font-size: 14px;
+  line-height: 1.9;
+  margin-bottom: 18px;
+}
+
+/* About Highlights */
+.about-highlights {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.about-highlight {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 17px;
+  border: 1px solid rgba(148, 163, 184, 0.15);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.03);
+  color: #60a5fa;
+}
+
+.about-highlight h4 {
+  color: #f8fafc;
+  font-size: 13px;
+  margin-bottom: 5px;
+}
+
+.about-highlight span {
+  display: block;
+  color: #94a3b8;
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+/* Developer Journey Card */
+.about-journey {
+  padding: 30px;
+  border: 1px solid rgba(148, 163, 184, 0.15);
+  border-radius: 18px;
+  background: rgba(17, 26, 46, 0.8);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2);
+}
+
+.journey-heading {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  color: #60a5fa;
+  margin-bottom: 32px;
+}
+
+.journey-heading h3 {
+  color: #f8fafc;
+  font-size: 19px;
+}
+
+/* Journey Items */
+.journey-item {
+  display: flex;
+  gap: 17px;
+  position: relative;
+  padding-bottom: 30px;
+}
+
+.journey-item:not(:last-child)::before {
+  content: "";
+  position: absolute;
+  left: 20px;
+  top: 43px;
+  width: 1px;
+  height: calc(100% - 43px);
+  background: #334155;
+}
+
+.journey-icon {
+  width: 42px;
+  height: 42px;
+  min-width: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(96, 165, 250, 0.3);
+  border-radius: 11px;
+  background: rgba(59, 130, 246, 0.1);
+  color: #60a5fa;
+  position: relative;
+  z-index: 1;
+}
+
+.journey-details {
+  padding-top: 3px;
+}
+
+.journey-number {
+  color: #60a5fa;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.journey-details h4 {
+  color: #f8fafc;
+  font-size: 15px;
+  margin: 9px 0;
+}
+
+.journey-details p {
+  color: #94a3b8;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+/* Bottom Message */
+.about-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 55px;
+  padding: 22px;
+  border: 1px solid rgba(96, 165, 250, 0.2);
+  border-radius: 13px;
+  background: rgba(59, 130, 246, 0.06);
+  color: #60a5fa;
+}
+
+.about-bottom p {
+  color: #cbd5e1;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* Tablet Responsive */
+@media (max-width: 900px) {
+  .about-content {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .about-text {
+    max-width: 700px;
+  }
+}
+
+/* Accessibility: About Section Color Contrast Optimization */
+
+/* About Section Label */
+.about-label {
+  color: var(--accent-color);
+}
+
+/* About Heading Gradient - Light Mode */
+:root[data-theme="light"] .about-heading h2 span {
+  background: linear-gradient(90deg, #1d4ed8, #6d28d9);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+/* About Text */
+.about-heading p,
+.about-text > p,
+.journey-details p,
+.about-highlight span {
+  color: var(--text-muted);
+}
+
+/* Highlight Cards */
+.about-highlight h4,
+.journey-heading h3,
+.journey-details h4 {
+  color: var(--text-primary);
+}
+
+/* Journey Heading and Icons */
+.journey-heading,
+.journey-icon,
+.journey-number {
+  color: var(--accent-color);
+}
+
+/* Bottom Message */
+.about-bottom {
+  color: var(--accent-color);
+}
+
+.about-bottom p {
+  color: var(--text-secondary);
+}
+
+/* Light Mode: About Highlight Text */
+:root[data-theme="light"] .about-highlight h4 {
+  color: #0f172a;
+}
+
+/* Mobile Responsive */
+@media (max-width: 550px) {
+  .about-section {
+    padding: 80px 5%;
+  }
+
+  .about-heading {
+    margin-bottom: 40px;
+  }
+
+  .about-text h3 {
+    font-size: 23px;
+  }
+
+  .about-highlights {
+    grid-template-columns: 1fr;
+  }
+
+  .about-journey {
+    padding: 22px 17px;
+  }
+
+  .journey-heading h3 {
+    font-size: 16px;
+  }
+
+  .journey-details h4 {
+    font-size: 13px;
+  }
+
+  .about-bottom {
+    align-items: flex-start;
+    padding: 17px;
+  }
+}
