@@ -120,3 +120,9 @@ Frontend Developer
 ## License
 
 This project is created for personal portfolio and educational purposes.
+
+## Screenshots
+
+### Portfolio Homepage
+
+![Portfolio Homepage](screenshots/portfolio-homepage.png)
