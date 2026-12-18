@@ -43,13 +43,13 @@ To run this project locally:
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR-GITHUB-USERNAME/jony-khan-portfolio.git
+git clone https://github.com/jonykhan10111-star/-jony-khan-portfolio.git
 ```
 
 ### 2. Navigate to the project directory
 
 ```bash
-cd jony-khan-portfolio
+cd -jony-khan-portfolio
 ```
 
 ### 3. Install dependencies
@@ -91,7 +91,6 @@ src/
 ├── sections/
 ├── styles/
 ├── App.tsx
-├── App.css
 ├── index.css
 └── main.tsx
 
@@ -101,6 +100,12 @@ public/
 ├── robots.txt
 ├── sitemap.xml
 └── jony-khan-resume.pdf
+
+docs/
+└── PROJECT_DOCUMENTATION.md
+
+screenshots/
+└── portfolio-homepage.png
 ```
 
 ## Live Demo
@@ -109,7 +114,9 @@ Coming soon.
 
 ## Screenshots
 
-Screenshots will be added soon.
+### Portfolio Homepage
+
+![Portfolio Homepage](screenshots/portfolio-homepage.png)
 
 ## Author
 
@@ -120,9 +127,3 @@ Frontend Developer
 ## License
 
 This project is created for personal portfolio and educational purposes.
-
-## Screenshots
-
-### Portfolio Homepage
-
-![Portfolio Homepage](screenshots/portfolio-homepage.png)
