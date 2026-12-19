@@ -2,6 +2,10 @@
 
 A personal portfolio website built with React and TypeScript to showcase my frontend development skills, projects, experience, and services.
 
+## Live Demo
+
+**[Visit My Live Portfolio](https://jony-khan-portfolio.netlify.app/)**
+
 ## About
 
 This portfolio represents my journey as a frontend developer. It is designed to present my skills, selected projects, professional background, and contact information through a modern and responsive interface.
@@ -49,7 +53,7 @@ git clone https://github.com/jonykhan10111-star/-jony-khan-portfolio.git
 ### 2. Navigate to the project directory
 
 ```bash
-cd -jony-khan-portfolio
+cd -- -jony-khan-portfolio
 ```
 
 ### 3. Install dependencies
@@ -95,6 +99,7 @@ src/
 └── main.tsx
 
 public/
+├── _redirects
 ├── favicon.svg
 ├── icons.svg
 ├── robots.txt
@@ -108,22 +113,8 @@ screenshots/
 └── portfolio-homepage.png
 ```
 
-## Live Demo
-
-Coming soon.
-
 ## Screenshots
 
 ### Portfolio Homepage
 
-![Portfolio Homepage](screenshots/portfolio-homepage.png)
-
-## Author
-
-**Jony Khan**
-
-Frontend Developer
-
-## License
-
-This project is created for personal portfolio and educational purposes.
+[Portfolio Homepage](https://github.com/jonykhan10111-star/-jony-khan-portfolio/blob/main/screenshots/portfolio-homepage.png) ([View Image](https://github.com/jonykhan10111-star/-jony-khan-portfolio/raw/main/screenshots/portfolio-homepage.png))
